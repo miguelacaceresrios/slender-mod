@@ -1,6 +1,6 @@
 # SlenderHunter
  
-Mod para **Slender: The Arrival** (remaster 2023, Unreal Engine 5.3) que añade un menú de trucos y una pistola para dispararle a Slender.
+Mod para **Slender: The Arrival** (remaster 2023, Unreal Engine 5.3) que añade un menú de trucos y un arma para dispararle a Slender.
  
 ![arma en el nivel Into the Abyss](./primerasversiones.png)
  
