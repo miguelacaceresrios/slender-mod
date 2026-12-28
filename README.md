@@ -42,7 +42,7 @@ Se genera en tiempo de ejecución con `ProceduralMeshComponent`. No necesita el 
  
 ## Instalación
  
-Requiere **UE4SS v4.0.0** (incluido en `ue4ss/UE4SS_v4.0.0.zip`).
+Requiere [**UE4SS v4.0.0**](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip).
  
 1. Abre la carpeta del juego:
    `steamapps\common\Slender - The Arrival\SlenderTheArrival\Binaries\Win64\`
@@ -50,6 +50,7 @@ Requiere **UE4SS v4.0.0** (incluido en `ue4ss/UE4SS_v4.0.0.zip`).
 3. Copia `mod\SlenderHunter\` a `ue4ss\Mods\`.
 4. Agrega `SlenderHunter : 1` en `ue4ss\Mods\mods.txt`, encima de la línea `Keybinds : 1`.
 5. Abre el juego.
+
 **Desinstalar:** borra `dwmapi.dll` y la carpeta `ue4ss\` de `Win64`.
  
 ## Estructura
@@ -64,7 +65,6 @@ SlenderMod/
 ├─ assets/pistol/
 │  ├─ gen_simple.py     genera pistol.obj (medidas en cm)
 │  └─ tolua.py          convierte pistol.obj a pistol_mesh.lua
-├─ ue4ss/               UE4SS v4.0.0 original
 ├─ docs/                estado del proyecto y capturas
 └─ backups/             versiones anteriores que funcionaron
 ```
@@ -82,6 +82,7 @@ SlenderMod/
 - Confirmar que el menú se dibuja (depende del HUD del juego; plan B: ImGui en C++).
 - Identificar la clase real de Slender con el recon (`F9`).
 - Inmortalidad real, quitar la estática y linterna infinita a partir del dump del jugador.
+
 ## Créditos
  
 - [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS): inyector y API Lua.

@@ -1,0 +1,19 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get install -y lua5.4
+      - name: Sintaxis de los scripts
+        run: find mod backups -name '*.lua' -print0 | xargs -0 -n1 luac5.4 -p
+      - name: La malla sale de sus generadores
+        run: |
+          cd assets/pistol && python3 gen_simple.py && python3 tolua.py
+          diff --strip-trailing-cr pistol_mesh.lua ../../mod/SlenderHunter/Scripts/pistol_mesh.lua
